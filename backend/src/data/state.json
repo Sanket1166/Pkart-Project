@@ -1,0 +1,297 @@
+{
+  "products": [
+    {
+      "id": "prod-1",
+      "name": "AeroPulse Wireless ANC Headphones",
+      "category": "Electronics",
+      "price": 149.99,
+      "originalPrice": 199.99,
+      "rating": 4.8,
+      "reviewsCount": 342,
+      "stock": 18,
+      "badge": "Best Seller",
+      "shortDescription": "40-hour battery life with adaptive hybrid noise cancellation.",
+      "description": "Experience studio-grade clarity with custom 40mm dynamic drivers, plush memory-foam ear cushions, multipoint Bluetooth 5.3 pairing, and ultra-fast USB-C charging.",
+      "specs": [
+        "40h ANC Battery",
+        "Bluetooth 5.3",
+        "USB-C Fast Charge",
+        "Foldable Design"
+      ],
+      "image": "/images/headphones.svg",
+      "accentColor": "#2563eb"
+    },
+    {
+      "id": "prod-2",
+      "name": "ChronoFit Pro Smartwatch",
+      "category": "Electronics",
+      "price": 199,
+      "originalPrice": 249,
+      "rating": 4.7,
+      "reviewsCount": 215,
+      "stock": 12,
+      "badge": "20% Off",
+      "shortDescription": "AMOLED fitness tracker with dual-band GPS and 10-day battery.",
+      "description": "Track workouts, heart rate variability, SpO2, and sleep stages on a bright 1.43-inch sapphire AMOLED display with 5ATM water resistance.",
+      "specs": [
+        "1.43\" AMOLED",
+        "Dual-Band GPS",
+        "5ATM Waterproof",
+        "10-Day Battery"
+      ],
+      "image": "/images/smartwatch.svg",
+      "accentColor": "#0f766e"
+    },
+    {
+      "id": "prod-3",
+      "name": "Lumina 65% Mechanical Keyboard",
+      "category": "Electronics",
+      "price": 119.5,
+      "originalPrice": 139,
+      "rating": 4.9,
+      "reviewsCount": 189,
+      "stock": 25,
+      "badge": "Top Rated",
+      "shortDescription": "Hot-swappable gasket-mount keyboard with PBT keycaps.",
+      "description": "Precision aluminum frame with pre-lubed tactile switches, customizable per-key RGB, and tri-mode wireless connectivity for Mac and Windows.",
+      "specs": [
+        "Hot-Swappable",
+        "Gasket Mount",
+        "Tri-Mode Wireless",
+        "PBT Keycaps"
+      ],
+      "image": "/images/keyboard.svg",
+      "accentColor": "#7c3aed"
+    },
+    {
+      "id": "prod-4",
+      "name": "VoltPack 20,000mAh PD Power Bank",
+      "category": "Electronics",
+      "price": 54.99,
+      "originalPrice": 69.99,
+      "rating": 4.6,
+      "reviewsCount": 410,
+      "stock": 34,
+      "badge": "Value Pick",
+      "shortDescription": "65W USB-C laptop and phone fast charger with smart LED display.",
+      "description": "Charge laptops, tablets, and phones simultaneously with dual USB-C PD ports and an aerospace-grade matte aluminum shell.",
+      "specs": [
+        "65W Output",
+        "20,000mAh",
+        "Dual USB-C + USB-A",
+        "Digital Watt Meter"
+      ],
+      "image": "/images/powerbank.svg",
+      "accentColor": "#ea580c"
+    },
+    {
+      "id": "prod-5",
+      "name": "NordicWeave Merino Overshirt",
+      "category": "Fashion",
+      "price": 89,
+      "originalPrice": 115,
+      "rating": 4.7,
+      "reviewsCount": 98,
+      "stock": 14,
+      "badge": "New Arrival",
+      "shortDescription": "Breathable brushed merino blend tailored for layering.",
+      "description": "Woven from ethically sourced merino wool and organic cotton for all-day comfort across changing seasons, finished with corozo nut buttons.",
+      "specs": [
+        "Merino & Organic Cotton",
+        "Relaxed Tailored Fit",
+        "Corozo Buttons",
+        "Machine Washable"
+      ],
+      "image": "/images/overshirt.svg",
+      "accentColor": "#1e293b"
+    },
+    {
+      "id": "prod-6",
+      "name": "StrideAir Knit Running Sneakers",
+      "category": "Fashion",
+      "price": 124,
+      "originalPrice": 150,
+      "rating": 4.8,
+      "reviewsCount": 276,
+      "stock": 20,
+      "badge": "Popular",
+      "shortDescription": "Featherweight responsive foam sole with breathable 3D knit upper.",
+      "description": "Engineered for daily miles and city commutes with high-rebound nitrogen-infused midsoles and high-traction carbon rubber outsoles.",
+      "specs": [
+        "235g Ultra-Light",
+        "Breathable 3D Knit",
+        "High-Rebound Foam",
+        "All-Surface Grip"
+      ],
+      "image": "/images/sneakers.svg",
+      "accentColor": "#dc2626"
+    },
+    {
+      "id": "prod-7",
+      "name": "UrbanShield Weatherproof Backpack",
+      "category": "Accessories",
+      "price": 94.99,
+      "originalPrice": 119.99,
+      "rating": 4.9,
+      "reviewsCount": 164,
+      "stock": 16,
+      "badge": "Editor's Choice",
+      "shortDescription": "22L recycled ripstop commuter pack with 16\" suspended laptop sleeve.",
+      "description": "Built for daily carry and weekend travel with YKK AquaGuard zippers, quick-access magnetic pockets, and breathable ergonomic shoulder straps.",
+      "specs": [
+        "22L Capacity",
+        "16\" Laptop Sleeve",
+        "Water-Resistant",
+        "Luggage Pass-Through"
+      ],
+      "image": "/images/backpack.svg",
+      "accentColor": "#0284c7"
+    },
+    {
+      "id": "prod-8",
+      "name": "Solstice Polarized Aviator Sunglasses",
+      "category": "Accessories",
+      "price": 68,
+      "originalPrice": 85,
+      "rating": 4.5,
+      "reviewsCount": 132,
+      "stock": 28,
+      "badge": "UV400",
+      "shortDescription": "Titanium frame with anti-reflective polarized TAC lenses.",
+      "description": "Ultra-lightweight titanium frames reduce pressure on the nose bridge while polarized lenses eliminate harsh road and water glare.",
+      "specs": [
+        "100% UV400",
+        "Polarized Lenses",
+        "Titanium Frame",
+        "Hard Case Included"
+      ],
+      "image": "/images/sunglasses.svg",
+      "accentColor": "#d97706"
+    },
+    {
+      "id": "prod-9",
+      "name": "BrewCraft Pour-Over Ceramic Kettle",
+      "category": "Home & Living",
+      "price": 79,
+      "originalPrice": 95,
+      "rating": 4.8,
+      "reviewsCount": 154,
+      "stock": 11,
+      "badge": "Barista Grade",
+      "shortDescription": "Precision gooseneck kettle with variable PID temperature control.",
+      "description": "Dial in exact brewing temperatures down to 1 degree for coffee and loose-leaf tea with an integrated brew stopwatch and matte steel body.",
+      "specs": [
+        "0.9L Capacity",
+        "PID Temp Control",
+        "Gooseneck Spout",
+        "60-Min Hold Mode"
+      ],
+      "image": "/images/kettle.svg",
+      "accentColor": "#4f46e5"
+    },
+    {
+      "id": "prod-10",
+      "name": "HaloDesk Minimalist LED Task Lamp",
+      "category": "Home & Living",
+      "price": 64.5,
+      "originalPrice": 79.5,
+      "rating": 4.7,
+      "reviewsCount": 121,
+      "stock": 21,
+      "badge": "Eye-Care",
+      "shortDescription": "Stepless dimming and color-temperature bar with wireless phone pad.",
+      "description": "Flicker-free CRI 95+ illumination protects your eyes during late-night work sessions while a 15W Qi base keeps your phone topped up.",
+      "specs": [
+        "CRI 95+ LED",
+        "2700K–6500K",
+        "15W Qi Charger",
+        "Touch Dimmer"
+      ],
+      "image": "/images/lamp.svg",
+      "accentColor": "#059669"
+    },
+    {
+      "id": "prod-11",
+      "name": "TerraStone Insulated Tumbler 24oz",
+      "category": "Home & Living",
+      "price": 32,
+      "originalPrice": 40,
+      "rating": 4.9,
+      "reviewsCount": 520,
+      "stock": 45,
+      "badge": "Eco Choice",
+      "shortDescription": "Double-wall vacuum stainless steel keeps drinks cold 24h or hot 12h.",
+      "description": "Cup-holder friendly powder-coated tumbler with a ceramic-lined interior that prevents metallic aftertaste and a leakproof sip lid.",
+      "specs": [
+        "24oz / 710ml",
+        "Ceramic Interior",
+        "24h Cold / 12h Hot",
+        "Dishwasher Safe"
+      ],
+      "image": "/images/tumbler.svg",
+      "accentColor": "#0d9488"
+    },
+    {
+      "id": "prod-12",
+      "name": "Nomad Leather MagSafe Wallet",
+      "category": "Accessories",
+      "price": 44,
+      "originalPrice": 55,
+      "rating": 4.6,
+      "reviewsCount": 87,
+      "stock": 30,
+      "badge": "Full-Grain",
+      "shortDescription": "Slim RFID-blocking full-grain leather sleeve holds up to 4 cards.",
+      "description": "Snaps securely with high-strength neodymium magnets and develops a rich natural patina over time with hand-burnished edges.",
+      "specs": [
+        "Full-Grain Leather",
+        "RFID Blocking",
+        "Holds 4 Cards",
+        "MagSafe Compatible"
+      ],
+      "image": "/images/wallet.svg",
+      "accentColor": "#92400e"
+    }
+  ],
+  "carts": {
+    "pkart-lthaqlf3": {
+      "items": [],
+      "promoCode": ""
+    }
+  },
+  "orders": [
+    {
+      "id": "PK-IWWO1720",
+      "orderNumber": "PK-IWWO1720",
+      "status": "Confirmed",
+      "createdAt": "2026-12-11T11:38:10.285Z",
+      "estimatedDelivery": "Dec 15, 2026",
+      "paymentMethod": "Cash on Delivery",
+      "customer": {
+        "fullName": "sanket",
+        "email": "abc@gmail.com",
+        "phone": "2345678234",
+        "address": "kdnfjojo",
+        "city": "benglore",
+        "postalCode": "223434"
+      },
+      "items": [
+        {
+          "productId": "prod-10",
+          "name": "HaloDesk Minimalist LED Task Lamp",
+          "category": "Home & Living",
+          "price": 64.5,
+          "image": "/images/lamp.svg",
+          "quantity": 1,
+          "lineTotal": 64.5
+        }
+      ],
+      "subtotal": 64.5,
+      "discount": 0,
+      "shipping": 7.99,
+      "tax": 5.16,
+      "total": 77.65,
+      "promoCode": ""
+    }
+  ]
+}
