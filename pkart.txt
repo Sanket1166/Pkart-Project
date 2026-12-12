@@ -1,0 +1,8 @@
+In the totol automatically the 20 extra is getting addeded 
+
+if procudt demo is having the price as 200
+and if prodcut dummy is having the price the 400 
+
+so the final output should be the 600 but there it is showing the 800
+
+so in each and every toatal 200 rupes extra is getting addes that is a kind of the bug
